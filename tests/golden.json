@@ -1,0 +1,12 @@
+{
+  "stats": {
+    "strict": 437,
+    "loose": 11,
+    "margin": 164,
+    "pairs": 612,
+    "unmatched_sa": 36,
+    "unmatched_zr": 609,
+    "strict_multi": 144
+  },
+  "fingerprint": "b5bfc2fc3e027767"
+}

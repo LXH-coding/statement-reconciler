@@ -1,0 +1,20 @@
+# 对账单清账匹配 — 依赖清单（Windows x64, Python 3.12.9）
+# 安装：D:/python.exe -m pip install -r requirements.txt
+#
+# ⚠️ 本机解释器陷阱：裸 `python` 可能解析到 D:\Scripts\python.exe（损坏的 venv 垫片），
+#    请统一用 D:\python.exe。
+
+# --- GUI ---
+PySide6==6.11.2
+
+# --- 表格 ---
+openpyxl==3.1.5
+xlrd==2.0.1              # 老格式 .xls 只读（openpyxl 不支持 .xls）
+
+# --- 开发 / 打包 ---
+pyinstaller==6.22.2
+pillow==12.3.0           # 仅 scripts/make_icon.py 生成图标用
+
+# 刻意不依赖：onnxruntime / rapidocr-onnxruntime / numpy / opencv-python /
+#            pymupdf / pdfplumber / pandas
+# 本工具只做 Excel 读取与金额配对，不碰 OCR 与 PDF；打包脚本里也显式排除了它们。
